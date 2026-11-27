@@ -36,24 +36,24 @@ export default function HomePage() {
     <div className="flex flex-col">
       {/* ==================== STUNNING GLOSSY HERO SECTION ==================== */}
       <section className="relative min-h-screen flex items-center overflow-hidden pt-28 pb-20">
-        {/* Full-Bleed High-Resolution Glossy Marble Background */}
+        {/* Full-Bleed Bright, Wide & Welcoming Glossy Marble Showroom Background */}
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/hero-marble.jpg"
-            alt="Monumental bookmatched Calacatta Gold and Nero Marquina marble gallery at Marble World"
+            src="/images/showroom-project.jpg"
+            alt="Wide sunlit luxury marble architectural foyer at Marble World"
             fill
             priority
             sizes="100vw"
-            className="object-cover object-center scale-[1.03]"
+            className="object-cover object-center brightness-105 contrast-[1.03]"
           />
-          {/* Deep Obsidian Vignette & Warm Champagne Ambient Glow */}
-          <div className="absolute inset-0 bg-gradient-to-t from-[#070709] via-[#070709]/45 to-[#070709]/65" />
-          <div className="absolute inset-0 bg-gradient-to-r from-[#070709]/80 via-[#070709]/35 to-transparent" />
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(212,175,55,0.26),transparent_55%)]" />
+          {/* Subtle Left Readability Scrim & Soft Bottom Transition (Keeps Image Bright & Wide) */}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#070709]/65 via-[#070709]/25 to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#070709] to-transparent" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(255,245,220,0.18),transparent_60%)]" />
           {/* Animated Specular Mirror-Sheen Sweep */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-white/[0.1] to-transparent animate-sheen"
+            className="pointer-events-none absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-white/[0.14] to-transparent animate-sheen"
           />
         </div>
 
