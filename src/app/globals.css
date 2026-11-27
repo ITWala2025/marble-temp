@@ -1,0 +1,137 @@
+@import "tailwindcss";
+
+:root {
+  --background: #070709;
+  --foreground: #f7f4ee;
+  --obsidian: #070709;
+  --charcoal: #0e0e13;
+  --alabaster: #f7f4ee;
+  --champagne: #d4af37;
+  --champagne-soft: #e2c48d;
+  --bronze: #8c6d3f;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --font-sans: var(--font-plus-jakarta), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-cormorant), Georgia, serif;
+  --font-mono: var(--font-jetbrains), ui-monospace, monospace;
+}
+
+html {
+  scroll-behavior: smooth;
+  background-color: #070709;
+  color: #f7f4ee;
+}
+
+body {
+  background-color: #070709;
+  color: #f7f4ee;
+  font-family: var(--font-sans);
+  overflow-x: hidden;
+}
+
+/* Glossy Mirror & Champagne Gold Effects */
+.gold-text-gradient {
+  background: linear-gradient(135deg, #f9eccf 0%, #d4af37 45%, #fff3d6 65%, #b68d40 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.gloss-surface {
+  background: linear-gradient(
+    145deg,
+    rgba(255, 255, 255, 0.08) 0%,
+    rgba(255, 255, 255, 0.02) 55%,
+    rgba(212, 175, 55, 0.05) 100%
+  );
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  box-shadow:
+    0 24px 60px -15px rgba(0, 0, 0, 0.75),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.22),
+    inset 0 -1px 0 0 rgba(255, 255, 255, 0.04);
+}
+
+.gloss-card {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(
+    160deg,
+    rgba(22, 22, 28, 0.92) 0%,
+    rgba(11, 11, 15, 0.96) 100%
+  );
+  border: 1px solid rgba(255, 255, 255, 0.12);
+  box-shadow:
+    0 20px 50px -12px rgba(0, 0, 0, 0.8),
+    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+  transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.45s ease,
+    box-shadow 0.45s ease;
+}
+
+.gloss-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    115deg,
+    transparent 20%,
+    rgba(255, 255, 255, 0.11) 45%,
+    rgba(226, 196, 141, 0.14) 50%,
+    transparent 75%
+  );
+  transform: translateX(-120%);
+  transition: transform 0.85s cubic-bezier(0.22, 1, 0.36, 1);
+  pointer-events: none;
+  z-index: 2;
+}
+
+.gloss-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(226, 196, 141, 0.45);
+  box-shadow:
+    0 30px 70px -15px rgba(0, 0, 0, 0.9),
+    0 0 36px -8px rgba(212, 175, 55, 0.22),
+    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+}
+
+.gloss-card:hover::before {
+  transform: translateX(120%);
+}
+
+.gloss-btn-gold {
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(135deg, #e8cf99 0%, #c9a86a 50%, #a57f3d 100%);
+  color: #09090c;
+  box-shadow:
+    0 12px 30px -6px rgba(212, 175, 55, 0.42),
+    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+  transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
+}
+
+.gloss-btn-gold:hover {
+  transform: translateY(-2px);
+  filter: brightness(1.06);
+  box-shadow:
+    0 18px 40px -6px rgba(212, 175, 55, 0.58),
+    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+}
+
+@keyframes slowSheen {
+  0% {
+    transform: translateX(-140%) skewX(-18deg);
+  }
+  50%,
+  100% {
+    transform: translateX(220%) skewX(-18deg);
+  }
+}
+
+.animate-sheen {
+  animation: slowSheen 7s ease-in-out infinite;
+}
