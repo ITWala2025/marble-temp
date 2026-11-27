@@ -46,34 +46,35 @@ export default function HomePage() {
             sizes="100vw"
             className="object-cover object-center brightness-105 contrast-[1.03]"
           />
-          {/* Subtle Left Readability Scrim & Soft Bottom Transition (Keeps Image Bright & Wide) */}
-          <div className="absolute inset-0 bg-gradient-to-r from-[#070709]/65 via-[#070709]/25 to-transparent" />
-          <div className="absolute inset-x-0 bottom-0 h-32 bg-gradient-to-t from-[#070709] to-transparent" />
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(255,245,220,0.18),transparent_60%)]" />
+          {/* Subtle Readability Scrim & Soft Transition to Marble White Canvas */}
+          <div className="absolute inset-0 bg-gradient-to-r from-[#0D0E11]/68 via-[#0D0E11]/28 to-transparent" />
+          <div className="absolute inset-x-0 bottom-0 h-28 bg-gradient-to-t from-[#F5F2EB] to-transparent" />
           {/* Animated Specular Mirror-Sheen Sweep */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-white/[0.14] to-transparent animate-sheen"
+            className="pointer-events-none absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-white/[0.16] to-transparent animate-sheen"
           />
         </div>
 
-        {/* Hero Foreground Content (Pure Typography & Polished Shine CTAs) */}
+        {/* Hero Foreground Content (Pure 2-Row Headline & Polished Shine CTAs) */}
         <div className="relative z-10 mx-auto w-full max-w-7xl px-6 lg:px-8">
-          <div className="max-w-3xl space-y-7">
-            <div className="animate-hero-up delay-100 inline-flex items-center gap-2.5 rounded-full gloss-surface px-4 py-1.5 text-xs font-medium uppercase tracking-[0.24em] text-[#E2C48D]">
+          <div className="max-w-5xl space-y-7">
+            <div className="animate-hero-up delay-100 inline-flex items-center gap-2.5 rounded-full gloss-surface-dark px-4 py-1.5 text-xs font-medium uppercase tracking-[0.24em] text-[#F5DFB0]">
               <span className="h-2 w-2 rounded-full bg-[#D4AF37] shadow-[0_0_12px_#D4AF37]" />
               <span>Quarried in Italy &amp; Spain · Mirror-Gloss Atelier</span>
             </div>
 
-            <h1 className="animate-hero-up delay-200 font-serif text-5xl sm:text-6xl lg:text-7xl xl:text-[5.75rem] font-semibold leading-[1.01] tracking-tight text-[#F7F4EE] drop-shadow-[0_12px_36px_rgba(0,0,0,0.75)]">
-              Sculpted by Earth. <br />
-              Polished to{" "}
-              <span className="gold-text-gradient italic font-medium">
-                Mirror Perfection.
+            <h1 className="animate-hero-up delay-200 font-serif text-4xl sm:text-5xl lg:text-6xl xl:text-[4.5rem] font-semibold leading-[1.08] tracking-tight text-white drop-shadow-[0_10px_30px_rgba(0,0,0,0.55)]">
+              <span className="block">Sculpted by Earth.</span>
+              <span className="block">
+                Polished to{" "}
+                <span className="hero-gold-gradient italic font-medium">
+                  Mirror Perfection.
+                </span>
               </span>
             </h1>
 
-            <p className="animate-hero-up delay-300 max-w-xl text-base sm:text-lg leading-relaxed text-[#E3DDD2] drop-shadow-[0_4px_16px_rgba(0,0,0,0.65)]">
+            <p className="animate-hero-up delay-300 max-w-xl text-base sm:text-lg leading-relaxed text-[#F3EFE6] drop-shadow-[0_4px_14px_rgba(0,0,0,0.55)]">
               Discover over 200+ rare varieties of imported Italian marble,
               translucent onyx, and exotic quartzites. Curated in monumental
               bookmatched slabs for visionary architects and bespoke residences.
@@ -86,7 +87,7 @@ export default function HomePage() {
               >
                 <span
                   aria-hidden="true"
-                  className="pointer-events-none absolute inset-y-0 -left-1/2 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/60 to-transparent transition-transform duration-700 group-hover:translate-x-[320%]"
+                  className="pointer-events-none absolute inset-y-0 -left-1/2 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/65 to-transparent transition-transform duration-700 group-hover:translate-x-[320%]"
                 />
                 <span className="relative z-10">Explore Stone Vault</span>
                 <ArrowUpRight className="relative z-10 h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
@@ -94,7 +95,7 @@ export default function HomePage() {
 
               <Link
                 href="/projects"
-                className="group relative overflow-hidden inline-flex items-center gap-2.5 rounded-full gloss-surface px-8 py-4 text-xs sm:text-sm font-medium uppercase tracking-[0.16em] text-[#F7F4EE] transition-all duration-300 hover:border-[#E2C48D]/65 hover:bg-white/10 hover:shadow-[0_0_28px_rgba(212,175,55,0.28)]"
+                className="group relative overflow-hidden inline-flex items-center gap-2.5 rounded-full gloss-surface-dark px-8 py-4 text-xs sm:text-sm font-medium uppercase tracking-[0.16em] text-white transition-all duration-300 hover:border-[#E2C48D]/75 hover:bg-black/60 hover:shadow-[0_0_28px_rgba(212,175,55,0.28)]"
               >
                 <span
                   aria-hidden="true"
@@ -109,23 +110,23 @@ export default function HomePage() {
       </section>
 
       {/* ==================== SIGNATURE COLLECTIONS SHOWCASE ==================== */}
-      <section className="relative py-24 sm:py-28 px-6 lg:px-8">
+      <section className="relative py-20 sm:py-24 px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-14">
             <div className="space-y-3">
-              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#D4AF37]">
+              <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9A7428]">
                 Curated Stone Vault
               </p>
-              <h2 className="font-serif text-3xl sm:text-5xl font-semibold text-[#F7F4EE]">
+              <h2 className="font-serif text-3xl sm:text-5xl font-semibold text-[#18181B]">
                 Iconic Mirror-Polished Slabs
               </h2>
             </div>
             <Link
               href="/collections"
-              className="inline-flex items-center gap-2 rounded-full gloss-surface px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#E2C48D] transition hover:border-[#E2C48D]/50"
+              className="inline-flex items-center gap-2 rounded-full gloss-surface px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-[#18181B] transition hover:border-[#C59B43]/60"
             >
               <span>View All Collections</span>
-              <ArrowUpRight className="h-3.5 w-3.5" />
+              <ArrowUpRight className="h-3.5 w-3.5 text-[#9A7428]" />
             </Link>
           </div>
 
@@ -144,30 +145,30 @@ export default function HomePage() {
                     sizes="(max-width: 768px) 100vw, 50vw"
                     className="object-cover transition duration-700 group-hover:scale-105"
                   />
-                  <div className="absolute inset-0 bg-gradient-to-t from-[#09090D]/80 via-transparent to-transparent" />
+                  <div className="absolute inset-0 bg-gradient-to-t from-black/45 via-transparent to-transparent" />
                   <div className="absolute top-3.5 left-3.5 flex items-center gap-2">
-                    <span className="rounded-full bg-black/65 backdrop-blur-md border border-white/15 px-3 py-1 text-[10px] font-medium uppercase tracking-widest text-[#E2C48D]">
+                    <span className="rounded-full bg-[#111216]/75 backdrop-blur-md border border-white/20 px-3 py-1 text-[10px] font-medium uppercase tracking-widest text-[#F5DFB0]">
                       {stone.category}
                     </span>
                   </div>
-                  <span className="absolute bottom-3.5 right-3.5 rounded-full bg-white/10 backdrop-blur-md border border-white/20 px-3 py-1 font-mono text-[11px] text-[#F7F4EE]">
+                  <span className="absolute bottom-3.5 right-3.5 rounded-full bg-white/85 backdrop-blur-md border border-white px-3 py-1 font-mono text-[11px] font-medium text-[#18181B]">
                     {stone.slabSize}
                   </span>
                 </div>
 
                 <div className="mt-5 flex items-start justify-between gap-4 px-1">
                   <div className="space-y-1.5">
-                    <h3 className="font-serif text-2xl sm:text-3xl font-semibold text-[#F7F4EE] group-hover:text-[#E2C48D] transition">
+                    <h3 className="font-serif text-2xl sm:text-3xl font-semibold text-[#18181B] group-hover:text-[#9A7428] transition">
                       {stone.name}
                     </h3>
-                    <p className="text-xs uppercase tracking-[0.18em] text-[#9E988C]">
+                    <p className="text-xs uppercase tracking-[0.18em] text-[#6E6A61]">
                       {stone.origin} · {stone.finish}
                     </p>
-                    <p className="text-sm text-[#B8B2A6] line-clamp-2 pt-1">
+                    <p className="text-sm text-[#4B4842] line-clamp-2 pt-1">
                       {stone.description}
                     </p>
                   </div>
-                  <span className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-white/15 bg-white/[0.06] text-[#E2C48D] transition group-hover:bg-[#D4AF37] group-hover:text-[#09090D]">
+                  <span className="mt-1 flex h-10 w-10 shrink-0 items-center justify-center rounded-full border border-[#18181B]/15 bg-white text-[#9A7428] transition group-hover:bg-[#C59B43] group-hover:text-white group-hover:border-transparent">
                     <ArrowUpRight className="h-4 w-4" />
                   </span>
                 </div>
@@ -178,45 +179,44 @@ export default function HomePage() {
       </section>
 
       {/* ==================== ARCHITECTURAL SHOWROOM SPOTLIGHT ==================== */}
-      <section className="relative py-20 px-6 lg:px-8">
+      <section className="relative py-16 px-6 lg:px-8">
         <div className="mx-auto max-w-7xl rounded-[2rem] gloss-surface overflow-hidden">
           <div className="grid grid-cols-1 lg:grid-cols-12">
-            <div className="relative min-h-[340px] lg:min-h-[480px] lg:col-span-7">
+            <div className="relative min-h-[340px] lg:min-h-[460px] lg:col-span-7">
               <Image
-                src={heroProject.image}
+                src="/images/hero-marble.jpg"
                 alt={heroProject.title}
                 fill
                 sizes="(max-width: 1024px) 100vw, 58vw"
                 className="object-cover"
               />
-              <div className="absolute inset-0 bg-gradient-to-r from-transparent via-transparent to-[#0B0B0F]/80 hidden lg:block" />
             </div>
 
             <div className="lg:col-span-5 p-8 sm:p-12 flex flex-col justify-center space-y-6">
-              <span className="inline-flex w-fit items-center gap-2 rounded-full border border-[#D4AF37]/30 bg-[#D4AF37]/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#E2C48D]">
+              <span className="inline-flex w-fit items-center gap-2 rounded-full border border-[#C59B43]/35 bg-[#C59B43]/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9A7428]">
                 <Sparkles className="h-3.5 w-3.5" />
                 <span>Bookmatched Architecture</span>
               </span>
-              <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-[#F7F4EE] leading-tight">
+              <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-[#18181B] leading-tight">
                 {heroProject.title}
               </h2>
-              <p className="text-sm leading-relaxed text-[#BDB7AB]">
+              <p className="text-sm leading-relaxed text-[#4B4842]">
                 {heroProject.summary}
               </p>
-              <div className="grid grid-cols-2 gap-4 border-y border-white/10 py-4 text-xs">
+              <div className="grid grid-cols-2 gap-4 border-y border-[#18181B]/10 py-4 text-xs">
                 <div>
-                  <p className="uppercase tracking-widest text-[#8E897E]">
+                  <p className="uppercase tracking-widest text-[#7A756B]">
                     Location
                   </p>
-                  <p className="mt-1 font-medium text-[#F7F4EE]">
+                  <p className="mt-1 font-medium text-[#18181B]">
                     {heroProject.location}
                   </p>
                 </div>
                 <div>
-                  <p className="uppercase tracking-widest text-[#8E897E]">
+                  <p className="uppercase tracking-widest text-[#7A756B]">
                     Surface Area
                   </p>
-                  <p className="mt-1 font-medium text-[#E2C48D]">
+                  <p className="mt-1 font-medium text-[#9A7428]">
                     {heroProject.areaSqFt}
                   </p>
                 </div>
@@ -234,13 +234,13 @@ export default function HomePage() {
       </section>
 
       {/* ==================== CRAFTSMANSHIP PILLARS ==================== */}
-      <section className="py-24 px-6 lg:px-8">
+      <section className="py-20 px-6 lg:px-8">
         <div className="mx-auto max-w-7xl">
           <div className="text-center max-w-2xl mx-auto space-y-3 mb-14">
-            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#D4AF37]">
+            <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9A7428]">
               The Marble World Standard
             </p>
-            <h2 className="font-serif text-3xl sm:text-5xl font-semibold text-[#F7F4EE]">
+            <h2 className="font-serif text-3xl sm:text-5xl font-semibold text-[#18181B]">
               Precision From Quarry to Installation
             </h2>
           </div>
@@ -255,17 +255,17 @@ export default function HomePage() {
                   className="gloss-card rounded-3xl p-6 space-y-4"
                 >
                   <div className="flex items-center justify-between">
-                    <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#D4AF37]/15 border border-[#D4AF37]/30 text-[#E2C48D]">
+                    <span className="flex h-11 w-11 items-center justify-center rounded-2xl bg-[#C59B43]/15 border border-[#C59B43]/30 text-[#9A7428]">
                       <Icon className="h-5 w-5" />
                     </span>
-                    <span className="font-mono text-xs text-[#D4AF37]">
+                    <span className="font-mono text-xs font-medium text-[#9A7428]">
                       {service.metric}
                     </span>
                   </div>
-                  <h3 className="font-serif text-xl font-semibold text-[#F7F4EE]">
+                  <h3 className="font-serif text-xl font-semibold text-[#18181B]">
                     {service.title}
                   </h3>
-                  <p className="text-sm leading-relaxed text-[#A9A397]">
+                  <p className="text-sm leading-relaxed text-[#4B4842]">
                     {service.description}
                   </p>
                 </div>
@@ -277,22 +277,22 @@ export default function HomePage() {
 
       {/* ==================== PRIVATE SHOWROOM CTA ==================== */}
       <section className="pb-24 px-6 lg:px-8">
-        <div className="mx-auto max-w-5xl rounded-[2.25rem] gloss-surface p-10 sm:p-14 text-center space-y-6 relative overflow-hidden">
+        <div className="mx-auto max-w-5xl rounded-[2.25rem] bg-[#141519] text-[#F7F4EE] p-10 sm:p-14 text-center space-y-6 relative overflow-hidden shadow-[0_30px_70px_-15px_rgba(24,24,27,0.28)] border border-white/15">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-48 w-96 rounded-full bg-[#D4AF37]/20 blur-3xl"
+            className="pointer-events-none absolute -top-24 left-1/2 -translate-x-1/2 h-48 w-96 rounded-full bg-[#D4AF37]/25 blur-3xl"
           />
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#E2C48D]">
+          <p className="relative z-10 text-xs font-semibold uppercase tracking-[0.25em] text-[#E2C48D]">
             Private Concierge Viewing
           </p>
-          <h2 className="font-serif text-3xl sm:text-5xl font-semibold text-[#F7F4EE]">
+          <h2 className="relative z-10 font-serif text-3xl sm:text-5xl font-semibold text-white">
             Select Your Exact Slabs in Person
           </h2>
-          <p className="mx-auto max-w-xl text-sm sm:text-base text-[#BEB8AC]">
+          <p className="relative z-10 mx-auto max-w-xl text-sm sm:text-base text-[#C8C2B6]">
             Walk our climate-controlled gallery with our stone specialists to
             inspect full-height bookmatched bundles under architectural lighting.
           </p>
-          <div className="pt-2">
+          <div className="relative z-10 pt-2">
             <Link
               href="/contact"
               className="inline-flex items-center gap-2 rounded-full gloss-btn-gold px-8 py-3.5 text-xs font-semibold uppercase tracking-[0.16em]"

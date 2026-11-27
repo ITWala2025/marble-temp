@@ -14,20 +14,20 @@ export default function ContactForm() {
   if (submitted) {
     return (
       <div className="rounded-3xl gloss-surface p-10 text-center space-y-4">
-        <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#D4AF37]/20 border border-[#D4AF37]/40 text-[#E2C48D]">
+        <span className="mx-auto flex h-14 w-14 items-center justify-center rounded-full bg-[#C59B43]/15 border border-[#C59B43]/40 text-[#9A7428]">
           <CheckCircle2 className="h-7 w-7" />
         </span>
-        <h3 className="font-serif text-3xl font-semibold text-[#F7F4EE]">
+        <h3 className="font-serif text-3xl font-semibold text-[#18181B]">
           Private Viewing Requested
         </h3>
-        <p className="text-sm text-[#BDB7AB] max-w-md mx-auto">
+        <p className="text-sm text-[#4B4842] max-w-md mx-auto">
           Thank you for contacting Marble World. Our stone concierge will reach
           out within 2 business hours to confirm your gallery appointment.
         </p>
         <button
           type="button"
           onClick={() => setSubmitted(false)}
-          className="rounded-full gloss-surface px-5 py-2 text-xs font-semibold uppercase tracking-wider text-[#E2C48D]"
+          className="rounded-full gloss-surface px-5 py-2 text-xs font-semibold uppercase tracking-wider text-[#9A7428]"
         >
           Send Another Inquiry
         </button>
@@ -44,7 +44,7 @@ export default function ContactForm() {
         <div className="space-y-1.5">
           <label
             htmlFor="name"
-            className="text-xs font-medium uppercase tracking-wider text-[#C8C2B6]"
+            className="text-xs font-semibold uppercase tracking-wider text-[#3F3E3A]"
           >
             Full Name
           </label>
@@ -53,13 +53,13 @@ export default function ContactForm() {
             name="name"
             required
             placeholder="Aarav Mehta"
-            className="w-full rounded-2xl border border-white/15 bg-black/40 px-4 py-3 text-sm text-white placeholder:text-[#6E6A61] focus:border-[#D4AF37] focus:outline-none"
+            className="w-full rounded-2xl border border-[#18181B]/12 bg-white/80 px-4 py-3 text-sm text-[#18181B] placeholder:text-[#9A9488] focus:border-[#C59B43] focus:outline-none"
           />
         </div>
         <div className="space-y-1.5">
           <label
             htmlFor="phone"
-            className="text-xs font-medium uppercase tracking-wider text-[#C8C2B6]"
+            className="text-xs font-semibold uppercase tracking-wider text-[#3F3E3A]"
           >
             Phone / WhatsApp
           </label>
@@ -69,7 +69,7 @@ export default function ContactForm() {
             type="tel"
             required
             placeholder="+91 98200 00000"
-            className="w-full rounded-2xl border border-white/15 bg-black/40 px-4 py-3 text-sm text-white placeholder:text-[#6E6A61] focus:border-[#D4AF37] focus:outline-none"
+            className="w-full rounded-2xl border border-[#18181B]/12 bg-white/80 px-4 py-3 text-sm text-[#18181B] placeholder:text-[#9A9488] focus:border-[#C59B43] focus:outline-none"
           />
         </div>
       </div>
@@ -78,7 +78,7 @@ export default function ContactForm() {
         <div className="space-y-1.5">
           <label
             htmlFor="email"
-            className="text-xs font-medium uppercase tracking-wider text-[#C8C2B6]"
+            className="text-xs font-semibold uppercase tracking-wider text-[#3F3E3A]"
           >
             Email Address
           </label>
@@ -88,20 +88,20 @@ export default function ContactForm() {
             type="email"
             required
             placeholder="studio@architects.in"
-            className="w-full rounded-2xl border border-white/15 bg-black/40 px-4 py-3 text-sm text-white placeholder:text-[#6E6A61] focus:border-[#D4AF37] focus:outline-none"
+            className="w-full rounded-2xl border border-[#18181B]/12 bg-white/80 px-4 py-3 text-sm text-[#18181B] placeholder:text-[#9A9488] focus:border-[#C59B43] focus:outline-none"
           />
         </div>
         <div className="space-y-1.5">
           <label
             htmlFor="interest"
-            className="text-xs font-medium uppercase tracking-wider text-[#C8C2B6]"
+            className="text-xs font-semibold uppercase tracking-wider text-[#3F3E3A]"
           >
             Stone Interest
           </label>
           <select
             id="interest"
             name="interest"
-            className="w-full rounded-2xl border border-white/15 bg-[#0C0C10] px-4 py-3 text-sm text-white focus:border-[#D4AF37] focus:outline-none"
+            className="w-full rounded-2xl border border-[#18181B]/12 bg-white/80 px-4 py-3 text-sm text-[#18181B] focus:border-[#C59B43] focus:outline-none"
           >
             <option>Italian Marble (Calacatta / Statuario)</option>
             <option>Exotic Quartzite &amp; Verde Alpi</option>
@@ -114,7 +114,7 @@ export default function ContactForm() {
       <div className="space-y-1.5">
         <label
           htmlFor="message"
-          className="text-xs font-medium uppercase tracking-wider text-[#C8C2B6]"
+          className="text-xs font-semibold uppercase tracking-wider text-[#3F3E3A]"
         >
           Project Details &amp; Approximate Sq. Ft.
         </label>
@@ -123,7 +123,7 @@ export default function ContactForm() {
           name="message"
           rows={4}
           placeholder="Tell us about your residence, hospitality project, or preferred visit date..."
-          className="w-full rounded-2xl border border-white/15 bg-black/40 px-4 py-3 text-sm text-white placeholder:text-[#6E6A61] focus:border-[#D4AF37] focus:outline-none"
+          className="w-full rounded-2xl border border-[#18181B]/12 bg-white/80 px-4 py-3 text-sm text-[#18181B] placeholder:text-[#9A9488] focus:border-[#C59B43] focus:outline-none"
         />
       </div>
 

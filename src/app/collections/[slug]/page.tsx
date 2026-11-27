@@ -56,7 +56,7 @@ export default async function StoneDetailPage({ params }: StonePageProps) {
       <div className="mx-auto max-w-6xl space-y-10">
         <Link
           href="/collections"
-          className="inline-flex items-center gap-2 rounded-full gloss-surface px-4 py-2 text-xs font-medium uppercase tracking-wider text-[#D4D0C8] hover:text-white"
+          className="inline-flex items-center gap-2 rounded-full gloss-surface px-4 py-2 text-xs font-medium uppercase tracking-wider text-[#3F3E3A] hover:text-[#18181B]"
         >
           <ArrowLeft className="h-3.5 w-3.5" />
           <span>Back to Collections</span>
@@ -64,7 +64,7 @@ export default async function StoneDetailPage({ params }: StonePageProps) {
 
         <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-center">
           <div className="lg:col-span-7">
-            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2rem] gloss-surface p-2">
+            <div className="relative aspect-[4/3] w-full overflow-hidden rounded-[2rem] gloss-surface p-2.5">
               <div className="relative h-full w-full overflow-hidden rounded-[1.5rem]">
                 <Image
                   src={stone.image}
@@ -79,44 +79,44 @@ export default async function StoneDetailPage({ params }: StonePageProps) {
           </div>
 
           <div className="lg:col-span-5 space-y-6">
-            <span className="inline-block rounded-full border border-[#D4AF37]/35 bg-[#D4AF37]/10 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#E2C48D]">
+            <span className="inline-block rounded-full border border-[#C59B43]/35 bg-[#C59B43]/10 px-4 py-1 text-xs font-semibold uppercase tracking-[0.2em] text-[#9A7428]">
               {stone.category}
             </span>
-            <h1 className="font-serif text-4xl sm:text-5xl font-semibold text-[#F7F4EE]">
+            <h1 className="font-serif text-4xl sm:text-5xl font-semibold text-[#18181B]">
               {stone.name}
             </h1>
-            <p className="text-sm sm:text-base leading-relaxed text-[#C2BCB0]">
+            <p className="text-sm sm:text-base leading-relaxed text-[#4B4842]">
               {stone.description}
             </p>
 
             {/* Technical Specs */}
             <div className="grid grid-cols-2 gap-4 rounded-2xl gloss-surface p-5 text-xs">
               <div>
-                <p className="uppercase tracking-widest text-[#8E897E]">Origin</p>
-                <p className="mt-1 font-medium text-[#F7F4EE]">{stone.origin}</p>
+                <p className="uppercase tracking-widest text-[#7A756B]">Origin</p>
+                <p className="mt-1 font-medium text-[#18181B]">{stone.origin}</p>
               </div>
               <div>
-                <p className="uppercase tracking-widest text-[#8E897E]">Finish</p>
-                <p className="mt-1 font-medium text-[#E2C48D]">{stone.finish}</p>
+                <p className="uppercase tracking-widest text-[#7A756B]">Finish</p>
+                <p className="mt-1 font-medium text-[#9A7428]">{stone.finish}</p>
               </div>
               <div>
-                <p className="uppercase tracking-widest text-[#8E897E]">Thickness</p>
-                <p className="mt-1 font-mono text-[#F7F4EE]">{stone.thickness}</p>
+                <p className="uppercase tracking-widest text-[#7A756B]">Thickness</p>
+                <p className="mt-1 font-mono text-[#18181B]">{stone.thickness}</p>
               </div>
               <div>
-                <p className="uppercase tracking-widest text-[#8E897E]">Slab Size</p>
-                <p className="mt-1 font-mono text-[#F7F4EE]">{stone.slabSize}</p>
+                <p className="uppercase tracking-widest text-[#7A756B]">Slab Size</p>
+                <p className="mt-1 font-mono text-[#18181B]">{stone.slabSize}</p>
               </div>
             </div>
 
             <div className="space-y-2.5">
-              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#D4AF37]">
+              <p className="text-xs font-semibold uppercase tracking-[0.2em] text-[#9A7428]">
                 Ideal Applications
               </p>
-              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-[#D8D3C8]">
+              <ul className="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-[#3F3E3A]">
                 {stone.applications.map((app) => (
                   <li key={app} className="flex items-center gap-2">
-                    <CheckCircle2 className="h-4 w-4 text-[#D4AF37] shrink-0" />
+                    <CheckCircle2 className="h-4 w-4 text-[#C59B43] shrink-0" />
                     <span>{app}</span>
                   </li>
                 ))}

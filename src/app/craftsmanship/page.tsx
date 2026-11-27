@@ -22,14 +22,14 @@ export default function CraftsmanshipPage() {
     <div className="pt-32 pb-24 px-6 lg:px-8">
       <div className="mx-auto max-w-7xl space-y-16">
         <header className="max-w-3xl space-y-4">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#D4AF37]">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9A7428]">
             Engineering &amp; Finish
           </p>
-          <h1 className="font-serif text-4xl sm:text-6xl font-semibold text-[#F7F4EE]">
+          <h1 className="font-serif text-4xl sm:text-6xl font-semibold text-[#18181B]">
             Italian Precision.{" "}
             <span className="gold-text-gradient italic">Mirror Finish.</span>
           </h1>
-          <p className="text-base text-[#BDB7AB] leading-relaxed">
+          <p className="text-base text-[#4B4842] leading-relaxed">
             Raw geological beauty demands uncompromising engineering. Our
             automated processing plant pairs multi-head resin polishing lines
             with robotic 5-axis CNC fabrication.
@@ -45,17 +45,17 @@ export default function CraftsmanshipPage() {
                 className="gloss-card rounded-3xl p-8 space-y-5"
               >
                 <div className="flex items-center justify-between">
-                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#D4AF37]/15 border border-[#D4AF37]/30 text-[#E2C48D]">
+                  <span className="flex h-12 w-12 items-center justify-center rounded-2xl bg-[#C59B43]/15 border border-[#C59B43]/30 text-[#9A7428]">
                     <Icon className="h-6 w-6" />
                   </span>
-                  <span className="rounded-full border border-white/15 bg-white/5 px-3.5 py-1 font-mono text-xs text-[#E2C48D]">
+                  <span className="rounded-full border border-[#18181B]/10 bg-white/80 px-3.5 py-1 font-mono text-xs font-medium text-[#9A7428]">
                     {service.metric}
                   </span>
                 </div>
-                <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-[#F7F4EE]">
+                <h2 className="font-serif text-2xl sm:text-3xl font-semibold text-[#18181B]">
                   {service.title}
                 </h2>
-                <p className="text-sm sm:text-base leading-relaxed text-[#B8B2A6]">
+                <p className="text-sm sm:text-base leading-relaxed text-[#4B4842]">
                   {service.description}
                 </p>
               </div>
@@ -65,10 +65,10 @@ export default function CraftsmanshipPage() {
 
         <div className="rounded-[2rem] gloss-surface p-8 sm:p-12 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8">
           <div className="space-y-2 max-w-2xl">
-            <h2 className="font-serif text-3xl font-semibold text-[#F7F4EE]">
+            <h2 className="font-serif text-3xl font-semibold text-[#18181B]">
               Bookmatching &amp; Dry-Lay Visualization
             </h2>
-            <p className="text-sm sm:text-base text-[#BDB7AB]">
+            <p className="text-sm sm:text-base text-[#4B4842]">
               Before a single slab leaves our yard, we conduct high-resolution
               digital dry-lay previews so your architectural team can approve
               every vein transition.

@@ -21,14 +21,14 @@ export default function ProjectsPage() {
     <div className="pt-32 pb-24 px-6 lg:px-8">
       <div className="mx-auto max-w-7xl space-y-14">
         <header className="max-w-3xl space-y-4">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#D4AF37]">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9A7428]">
             Architectural Portfolio
           </p>
-          <h1 className="font-serif text-4xl sm:text-6xl font-semibold text-[#F7F4EE]">
+          <h1 className="font-serif text-4xl sm:text-6xl font-semibold text-[#18181B]">
             Landmarks Clad in{" "}
             <span className="gold-text-gradient italic">Timeless Stone</span>
           </h1>
-          <p className="text-base text-[#BDB7AB] leading-relaxed">
+          <p className="text-base text-[#4B4842] leading-relaxed">
             From double-height penthouse foyers to five-star hospitality atriums,
             see how leading architects transform spaces with our matched bundles.
           </p>
@@ -55,33 +55,33 @@ export default function ProjectsPage() {
               </div>
 
               <div className="lg:col-span-5 p-8 sm:p-10 flex flex-col justify-center space-y-5">
-                <span className="inline-block w-fit rounded-full border border-[#D4AF37]/30 bg-[#D4AF37]/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#E2C48D]">
+                <span className="inline-block w-fit rounded-full border border-[#C59B43]/35 bg-[#C59B43]/10 px-3.5 py-1 text-[11px] font-semibold uppercase tracking-[0.2em] text-[#9A7428]">
                   {project.category}
                 </span>
-                <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-[#F7F4EE]">
+                <h2 className="font-serif text-3xl sm:text-4xl font-semibold text-[#18181B]">
                   {project.title}
                 </h2>
-                <p className="flex items-center gap-2 text-xs uppercase tracking-widest text-[#A39E93]">
-                  <MapPin className="h-3.5 w-3.5 text-[#D4AF37]" />
+                <p className="flex items-center gap-2 text-xs uppercase tracking-widest text-[#6E6A61]">
+                  <MapPin className="h-3.5 w-3.5 text-[#C59B43]" />
                   <span>{project.location}</span>
                 </p>
-                <p className="text-sm leading-relaxed text-[#C2BCB0]">
+                <p className="text-sm leading-relaxed text-[#4B4842]">
                   {project.summary}
                 </p>
-                <div className="grid grid-cols-2 gap-4 border-t border-white/10 pt-4 text-xs">
+                <div className="grid grid-cols-2 gap-4 border-t border-[#18181B]/10 pt-4 text-xs">
                   <div>
-                    <p className="uppercase tracking-widest text-[#8E897E]">
+                    <p className="uppercase tracking-widest text-[#7A756B]">
                       Stone Curated
                     </p>
-                    <p className="mt-1 font-medium text-[#F7F4EE]">
+                    <p className="mt-1 font-medium text-[#18181B]">
                       {project.stoneUsed}
                     </p>
                   </div>
                   <div>
-                    <p className="uppercase tracking-widest text-[#8E897E]">
+                    <p className="uppercase tracking-widest text-[#7A756B]">
                       Total Area
                     </p>
-                    <p className="mt-1 font-mono text-[#E2C48D]">
+                    <p className="mt-1 font-mono font-medium text-[#9A7428]">
                       {project.areaSqFt}
                     </p>
                   </div>
@@ -93,10 +93,10 @@ export default function ProjectsPage() {
 
         <div className="rounded-3xl gloss-surface p-8 sm:p-10 flex flex-col sm:flex-row items-center justify-between gap-6">
           <div>
-            <h3 className="font-serif text-2xl sm:text-3xl font-semibold text-[#F7F4EE]">
+            <h3 className="font-serif text-2xl sm:text-3xl font-semibold text-[#18181B]">
               Planning a Bespoke Residential or Commercial Project?
             </h3>
-            <p className="text-sm text-[#B8B2A6] mt-1">
+            <p className="text-sm text-[#4B4842] mt-1">
               Request sample kits and CAD/BIM slab layouts for your studio.
             </p>
           </div>

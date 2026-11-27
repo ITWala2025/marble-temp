@@ -112,7 +112,7 @@ export default function RootLayout({
       lang="en"
       className={`${cormorant.variable} ${plusJakarta.variable} ${jetbrainsMono.variable} h-full antialiased`}
     >
-      <body className="min-h-full flex flex-col bg-[#070709] text-[#F7F4EE] selection:bg-[#D4AF37]/30 selection:text-white">
+      <body className="min-h-full flex flex-col bg-[#F5F2EB] text-[#18181B] selection:bg-[#D4AF37]/30 selection:text-[#111216]">
         <JsonLd data={organizationSchema} />
         <Navbar />
         <main className="flex-1">{children}</main>

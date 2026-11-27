@@ -1,13 +1,14 @@
 @import "tailwindcss";
 
 :root {
-  --background: #070709;
-  --foreground: #f7f4ee;
-  --obsidian: #070709;
-  --charcoal: #0e0e13;
-  --alabaster: #f7f4ee;
-  --champagne: #d4af37;
-  --champagne-soft: #e2c48d;
+  --background: #f5f2eb;
+  --foreground: #18181b;
+  --marble-white: #f5f2eb;
+  --alabaster: #fcfaf6;
+  --charcoal: #1c1d22;
+  --rich-black: #0d0e11;
+  --champagne: #c59b43;
+  --champagne-bright: #e2c48d;
   --bronze: #8c6d3f;
 }
 
@@ -21,53 +22,80 @@
 
 html {
   scroll-behavior: smooth;
-  background-color: #070709;
-  color: #f7f4ee;
+  background-color: #f5f2eb;
+  color: #18181b;
 }
 
 body {
-  background-color: #070709;
-  color: #f7f4ee;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(212, 175, 55, 0.08), transparent 38%),
+    radial-gradient(circle at 88% 22%, rgba(255, 255, 255, 0.9), transparent 45%),
+    #f5f2eb;
+  color: #18181b;
   font-family: var(--font-sans);
   overflow-x: hidden;
 }
 
-/* Glossy Mirror & Champagne Gold Effects */
+/* Warm Veined Gold & Metallic Gradients */
 .gold-text-gradient {
-  background: linear-gradient(135deg, #f9eccf 0%, #d4af37 45%, #fff3d6 65%, #b68d40 100%);
+  background: linear-gradient(135deg, #9a7428 0%, #d4af37 42%, #f1d99a 62%, #8e6922 100%);
   -webkit-background-clip: text;
   background-clip: text;
   color: transparent;
 }
 
+.hero-gold-gradient {
+  background: linear-gradient(135deg, #fff4d6 0%, #e2c48d 45%, #fff8e7 70%, #c9a86a 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+/* High-Gloss Frosted Marble Glassmorphism (Light Pages) */
 .gloss-surface {
   background: linear-gradient(
     145deg,
-    rgba(255, 255, 255, 0.08) 0%,
-    rgba(255, 255, 255, 0.02) 55%,
-    rgba(212, 175, 55, 0.05) 100%
+    rgba(255, 255, 255, 0.82) 0%,
+    rgba(252, 250, 246, 0.65) 60%,
+    rgba(212, 175, 55, 0.08) 100%
   );
   backdrop-filter: blur(22px);
   -webkit-backdrop-filter: blur(22px);
-  border: 1px solid rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.9);
   box-shadow:
-    0 24px 60px -15px rgba(0, 0, 0, 0.75),
-    inset 0 1px 0 0 rgba(255, 255, 255, 0.22),
-    inset 0 -1px 0 0 rgba(255, 255, 255, 0.04);
+    0 20px 50px -15px rgba(24, 24, 27, 0.1),
+    0 4px 16px -4px rgba(197, 155, 67, 0.08),
+    inset 0 1px 0 0 rgba(255, 255, 255, 1);
 }
 
+/* Dark Glassmorphic Surface (For Hero Overlays) */
+.gloss-surface-dark {
+  background: linear-gradient(
+    145deg,
+    rgba(20, 21, 26, 0.72) 0%,
+    rgba(13, 14, 17, 0.58) 100%
+  );
+  backdrop-filter: blur(22px);
+  -webkit-backdrop-filter: blur(22px);
+  border: 1px solid rgba(255, 255, 255, 0.22);
+  box-shadow:
+    0 20px 45px -12px rgba(0, 0, 0, 0.45),
+    inset 0 1px 0 0 rgba(255, 255, 255, 0.25);
+}
+
+/* High-Gloss Luxury Stone Card */
 .gloss-card {
   position: relative;
   overflow: hidden;
   background: linear-gradient(
     160deg,
-    rgba(22, 22, 28, 0.92) 0%,
-    rgba(11, 11, 15, 0.96) 100%
+    rgba(255, 255, 255, 0.92) 0%,
+    rgba(248, 245, 238, 0.88) 100%
   );
-  border: 1px solid rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(24, 24, 27, 0.08);
   box-shadow:
-    0 20px 50px -12px rgba(0, 0, 0, 0.8),
-    inset 0 1px 0 rgba(255, 255, 255, 0.18);
+    0 18px 42px -14px rgba(24, 24, 27, 0.12),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
   transition: transform 0.45s cubic-bezier(0.22, 1, 0.36, 1),
     border-color 0.45s ease,
     box-shadow 0.45s ease;
@@ -80,8 +108,8 @@ body {
   background: linear-gradient(
     115deg,
     transparent 20%,
-    rgba(255, 255, 255, 0.11) 45%,
-    rgba(226, 196, 141, 0.14) 50%,
+    rgba(255, 255, 255, 0.55) 45%,
+    rgba(226, 196, 141, 0.25) 52%,
     transparent 75%
   );
   transform: translateX(-120%);
@@ -92,11 +120,11 @@ body {
 
 .gloss-card:hover {
   transform: translateY(-6px);
-  border-color: rgba(226, 196, 141, 0.45);
+  border-color: rgba(197, 155, 67, 0.5);
   box-shadow:
-    0 30px 70px -15px rgba(0, 0, 0, 0.9),
-    0 0 36px -8px rgba(212, 175, 55, 0.22),
-    inset 0 1px 0 rgba(255, 255, 255, 0.28);
+    0 28px 60px -15px rgba(24, 24, 27, 0.18),
+    0 0 32px -8px rgba(212, 175, 55, 0.24),
+    inset 0 1px 0 rgba(255, 255, 255, 1);
 }
 
 .gloss-card:hover::before {
@@ -106,20 +134,20 @@ body {
 .gloss-btn-gold {
   position: relative;
   overflow: hidden;
-  background: linear-gradient(135deg, #e8cf99 0%, #c9a86a 50%, #a57f3d 100%);
-  color: #09090c;
+  background: linear-gradient(135deg, #ebd39f 0%, #c9a356 52%, #a27a30 100%);
+  color: #111216;
   box-shadow:
-    0 12px 30px -6px rgba(212, 175, 55, 0.42),
-    inset 0 1px 0 rgba(255, 255, 255, 0.65);
+    0 12px 28px -6px rgba(197, 155, 67, 0.45),
+    inset 0 1px 0 rgba(255, 255, 255, 0.72);
   transition: transform 0.3s ease, box-shadow 0.3s ease, filter 0.3s ease;
 }
 
 .gloss-btn-gold:hover {
   transform: translateY(-2px);
-  filter: brightness(1.06);
+  filter: brightness(1.05);
   box-shadow:
-    0 18px 40px -6px rgba(212, 175, 55, 0.58),
-    inset 0 1px 0 rgba(255, 255, 255, 0.8);
+    0 18px 36px -6px rgba(197, 155, 67, 0.6),
+    inset 0 1px 0 rgba(255, 255, 255, 0.85);
 }
 
 @keyframes slowSheen {
@@ -139,8 +167,8 @@ body {
 @keyframes heroFadeUp {
   0% {
     opacity: 0;
-    transform: translateY(28px);
-    filter: blur(6px);
+    transform: translateY(26px);
+    filter: blur(5px);
   }
   100% {
     opacity: 1;
@@ -149,37 +177,9 @@ body {
   }
 }
 
-@keyframes heroShowcaseIn {
-  0% {
-    opacity: 0;
-    transform: translateY(24px) scale(0.96);
-  }
-  100% {
-    opacity: 1;
-    transform: translateY(0) scale(1);
-  }
-}
-
-@keyframes gentleFloat {
-  0%,
-  100% {
-    transform: translateY(0px);
-  }
-  50% {
-    transform: translateY(-8px);
-  }
-}
-
 .animate-hero-up {
   opacity: 0;
   animation: heroFadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
-}
-
-.animate-hero-showcase {
-  opacity: 0;
-  animation:
-    heroShowcaseIn 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards,
-    gentleFloat 7s ease-in-out 1.3s infinite;
 }
 
 .delay-100 {
@@ -193,7 +193,4 @@ body {
 }
 .delay-400 {
   animation-delay: 440ms;
-}
-.delay-500 {
-  animation-delay: 560ms;
 }
