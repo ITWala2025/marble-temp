@@ -36,7 +36,7 @@ export default function CollectionsGrid({ stones }: { stones: MarbleStone[] }) {
               className={`rounded-full px-5 py-2 text-xs font-semibold uppercase tracking-wider transition ${
                 active
                   ? "gloss-btn-gold"
-                  : "gloss-surface text-[#3F3E3A] hover:text-[#18181B] hover:border-[#C59B43]/60"
+                  : "gloss-surface text-[#18181B] hover:border-[#C59B43]/60 hover:text-[#8A651D]"
               }`}
             >
               {category}
@@ -72,17 +72,17 @@ export default function CollectionsGrid({ stones }: { stones: MarbleStone[] }) {
 
             <div className="mt-4 flex flex-1 flex-col justify-between space-y-3 px-1">
               <div>
-                <h2 className="font-serif text-2xl font-semibold text-[#18181B] group-hover:text-[#9A7428] transition">
+                <h2 className="font-serif text-2xl font-semibold text-[#18181B] group-hover:text-[#8A651D] transition">
                   {stone.name}
                 </h2>
-                <p className="mt-0.5 text-xs uppercase tracking-wider text-[#6E6A61]">
+                <p className="mt-0.5 text-xs uppercase tracking-wider text-[#57534A]">
                   {stone.origin} · {stone.finish}
                 </p>
-                <p className="mt-2 text-sm text-[#4B4842] line-clamp-2">
+                <p className="mt-2 text-sm text-[#3F3E3A] line-clamp-2">
                   {stone.description}
                 </p>
               </div>
-              <div className="flex items-center justify-between border-t border-[#18181B]/10 pt-3 text-xs text-[#9A7428]">
+              <div className="flex items-center justify-between border-t border-[#18181B]/10 pt-3 text-xs text-[#8A651D]">
                 <span className="font-mono font-medium">{stone.slabSize}</span>
                 <span className="inline-flex items-center gap-1 font-semibold uppercase tracking-wider">
                   Inspect Slab <ArrowUpRight className="h-3.5 w-3.5" />

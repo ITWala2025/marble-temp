@@ -20,14 +20,14 @@ export default function CollectionsPage() {
     <div className="pt-32 pb-24 px-6 lg:px-8">
       <div className="mx-auto max-w-7xl space-y-12">
         <header className="max-w-3xl space-y-4">
-          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#9A7428]">
+          <p className="text-xs font-semibold uppercase tracking-[0.25em] text-[#8A651D]">
             The Stone Vault
           </p>
           <h1 className="font-serif text-4xl sm:text-6xl font-semibold text-[#18181B]">
             Mirror-Polished{" "}
             <span className="gold-text-gradient italic">Natural Stones</span>
           </h1>
-          <p className="text-base text-[#4B4842] leading-relaxed">
+          <p className="text-base text-[#3F3E3A] leading-relaxed">
             Every slab in our gallery is hand-selected at European and global
             quarries, resin-treated, and diamond-polished to an architectural
             mirror sheen.
