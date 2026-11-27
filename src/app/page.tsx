@@ -35,8 +35,8 @@ export default function HomePage() {
   return (
     <div className="flex flex-col">
       {/* ==================== STUNNING GLOSSY HERO SECTION ==================== */}
-      <section className="relative min-h-screen flex flex-col justify-end overflow-hidden pt-28 pb-14 sm:pb-20">
-        {/* Background High-Gloss Marble Photography */}
+      <section className="relative min-h-screen flex items-center overflow-hidden pt-28 pb-20">
+        {/* Full-Bleed High-Resolution Glossy Marble Background */}
         <div className="absolute inset-0 z-0">
           <Image
             src="/images/hero-marble.jpg"
@@ -44,112 +44,66 @@ export default function HomePage() {
             fill
             priority
             sizes="100vw"
-            className="object-cover object-center scale-[1.02]"
+            className="object-cover object-center scale-[1.03]"
           />
           {/* Deep Obsidian Vignette & Warm Champagne Ambient Glow */}
-          <div className="absolute inset-0 bg-gradient-to-t from-[#070709] via-[#070709]/55 to-[#070709]/70" />
-          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(212,175,55,0.22),transparent_55%)]" />
+          <div className="absolute inset-0 bg-gradient-to-t from-[#070709] via-[#070709]/45 to-[#070709]/65" />
+          <div className="absolute inset-0 bg-gradient-to-r from-[#070709]/80 via-[#070709]/35 to-transparent" />
+          <div className="absolute inset-0 bg-[radial-gradient(ellipse_at_top_right,rgba(212,175,55,0.26),transparent_55%)]" />
           {/* Animated Specular Mirror-Sheen Sweep */}
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-white/[0.08] to-transparent animate-sheen"
+            className="pointer-events-none absolute inset-y-0 w-1/3 bg-gradient-to-r from-transparent via-white/[0.1] to-transparent animate-sheen"
           />
         </div>
 
-        {/* Hero Foreground Content */}
+        {/* Hero Foreground Content (Pure Typography & Polished Shine CTAs) */}
         <div className="relative z-10 mx-auto w-full max-w-7xl px-6 lg:px-8">
-          <div className="grid grid-cols-1 gap-10 lg:grid-cols-12 lg:items-end">
-            {/* Left Editorial Headline & CTAs */}
-            <div className="lg:col-span-8 space-y-7">
-              <div className="inline-flex items-center gap-2.5 rounded-full gloss-surface px-4 py-1.5 text-xs font-medium uppercase tracking-[0.22em] text-[#E2C48D]">
-                <span className="h-2 w-2 rounded-full bg-[#D4AF37] shadow-[0_0_10px_#D4AF37]" />
-                <span>Quarried in Italy &amp; Spain · Mirror-Gloss Atelier</span>
-              </div>
-
-              <h1 className="font-serif text-5xl sm:text-6xl lg:text-7xl xl:text-[5.25rem] font-semibold leading-[1.03] tracking-tight text-[#F7F4EE]">
-                Sculpted by Earth. <br />
-                Polished to{" "}
-                <span className="gold-text-gradient italic font-medium">
-                  Mirror Perfection.
-                </span>
-              </h1>
-
-              <p className="max-w-2xl text-base sm:text-lg leading-relaxed text-[#D8D3C8]">
-                Discover over 200+ rare varieties of imported Italian marble,
-                translucent onyx, and exotic quartzites. Curated in monumental
-                bookmatched slabs for visionary architects and bespoke residences.
-              </p>
-
-              <div className="flex flex-wrap items-center gap-4 pt-1">
-                <Link
-                  href="/collections"
-                  className="inline-flex items-center gap-2.5 rounded-full gloss-btn-gold px-7 py-3.5 text-xs sm:text-sm font-semibold uppercase tracking-[0.16em]"
-                >
-                  <span>Explore Stone Vault</span>
-                  <ArrowUpRight className="h-4 w-4" />
-                </Link>
-                <Link
-                  href="/projects"
-                  className="inline-flex items-center gap-2.5 rounded-full gloss-surface px-7 py-3.5 text-xs sm:text-sm font-medium uppercase tracking-[0.16em] text-[#F7F4EE] transition hover:border-[#E2C48D]/50 hover:bg-white/10"
-                >
-                  <span>Signature Projects</span>
-                </Link>
-              </div>
+          <div className="max-w-3xl space-y-7">
+            <div className="animate-hero-up delay-100 inline-flex items-center gap-2.5 rounded-full gloss-surface px-4 py-1.5 text-xs font-medium uppercase tracking-[0.24em] text-[#E2C48D]">
+              <span className="h-2 w-2 rounded-full bg-[#D4AF37] shadow-[0_0_12px_#D4AF37]" />
+              <span>Quarried in Italy &amp; Spain · Mirror-Gloss Atelier</span>
             </div>
 
-            {/* Right Floating Glossy Slab Spotlight Card */}
-            <div className="lg:col-span-4">
+            <h1 className="animate-hero-up delay-200 font-serif text-5xl sm:text-6xl lg:text-7xl xl:text-[5.75rem] font-semibold leading-[1.01] tracking-tight text-[#F7F4EE] drop-shadow-[0_12px_36px_rgba(0,0,0,0.75)]">
+              Sculpted by Earth. <br />
+              Polished to{" "}
+              <span className="gold-text-gradient italic font-medium">
+                Mirror Perfection.
+              </span>
+            </h1>
+
+            <p className="animate-hero-up delay-300 max-w-xl text-base sm:text-lg leading-relaxed text-[#E3DDD2] drop-shadow-[0_4px_16px_rgba(0,0,0,0.65)]">
+              Discover over 200+ rare varieties of imported Italian marble,
+              translucent onyx, and exotic quartzites. Curated in monumental
+              bookmatched slabs for visionary architects and bespoke residences.
+            </p>
+
+            <div className="animate-hero-up delay-400 flex flex-wrap items-center gap-4 pt-2">
               <Link
-                href="/collections/calacatta-gold-imperiale"
-                className="group block rounded-3xl gloss-surface p-4 transition duration-500 hover:border-[#E2C48D]/50"
+                href="/collections"
+                className="group relative overflow-hidden inline-flex items-center gap-2.5 rounded-full gloss-btn-gold px-8 py-4 text-xs sm:text-sm font-semibold uppercase tracking-[0.16em]"
               >
-                <div className="relative aspect-[4/3] w-full overflow-hidden rounded-2xl">
-                  <Image
-                    src="/images/calacatta-gold.jpg"
-                    alt="Calacatta Gold Imperiale mirror-polished Italian marble slab"
-                    fill
-                    sizes="(max-width: 1024px) 100vw, 33vw"
-                    className="object-cover transition duration-700 group-hover:scale-105"
-                  />
-                  <div className="absolute inset-0 bg-gradient-to-t from-black/75 via-transparent to-transparent" />
-                  <span className="absolute top-3 left-3 rounded-full bg-black/60 backdrop-blur-md border border-white/15 px-3 py-1 text-[10px] font-medium uppercase tracking-widest text-[#E2C48D]">
-                    Featured Slab
-                  </span>
-                </div>
-                <div className="mt-3.5 flex items-center justify-between px-1">
-                  <div>
-                    <p className="font-serif text-xl font-semibold text-[#F7F4EE]">
-                      Calacatta Gold Imperiale
-                    </p>
-                    <p className="text-xs text-[#A9A397]">
-                      Carrara, Italy · 20mm Mirror Polish
-                    </p>
-                  </div>
-                  <span className="flex h-9 w-9 items-center justify-center rounded-full bg-white/10 border border-white/15 text-[#E2C48D] transition group-hover:bg-[#D4AF37] group-hover:text-[#09090D]">
-                    <ArrowUpRight className="h-4 w-4" />
-                  </span>
-                </div>
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-y-0 -left-1/2 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/60 to-transparent transition-transform duration-700 group-hover:translate-x-[320%]"
+                />
+                <span className="relative z-10">Explore Stone Vault</span>
+                <ArrowUpRight className="relative z-10 h-4 w-4 transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
+              </Link>
+
+              <Link
+                href="/projects"
+                className="group relative overflow-hidden inline-flex items-center gap-2.5 rounded-full gloss-surface px-8 py-4 text-xs sm:text-sm font-medium uppercase tracking-[0.16em] text-[#F7F4EE] transition-all duration-300 hover:border-[#E2C48D]/65 hover:bg-white/10 hover:shadow-[0_0_28px_rgba(212,175,55,0.28)]"
+              >
+                <span
+                  aria-hidden="true"
+                  className="pointer-events-none absolute inset-y-0 -left-1/2 w-1/2 -skew-x-12 bg-gradient-to-r from-transparent via-white/25 to-transparent transition-transform duration-700 group-hover:translate-x-[320%]"
+                />
+                <span className="relative z-10">Signature Projects</span>
+                <ArrowUpRight className="relative z-10 h-4 w-4 text-[#E2C48D] transition-transform duration-300 group-hover:translate-x-0.5 group-hover:-translate-y-0.5" />
               </Link>
             </div>
-          </div>
-
-          {/* Bottom Glossy Metrics Strip */}
-          <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4 rounded-3xl gloss-surface p-5 sm:p-6">
-            {[
-              { value: "200+", label: "Imported Stone Varieties" },
-              { value: "95+ GU", label: "Diamond Mirror Gloss" },
-              { value: "±0.2mm", label: "5-Axis CNC Tolerance" },
-              { value: "18+", label: "Global Quarry Partners" },
-            ].map((stat) => (
-              <div key={stat.label} className="space-y-1 border-l border-white/10 pl-4 first:border-l-0 first:pl-0">
-                <p className="font-serif text-2xl sm:text-3xl font-semibold gold-text-gradient">
-                  {stat.value}
-                </p>
-                <p className="text-[11px] sm:text-xs uppercase tracking-[0.15em] text-[#A9A397]">
-                  {stat.label}
-                </p>
-              </div>
-            ))}
           </div>
         </div>
       </section>

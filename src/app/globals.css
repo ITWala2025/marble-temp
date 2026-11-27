@@ -135,3 +135,65 @@ body {
 .animate-sheen {
   animation: slowSheen 7s ease-in-out infinite;
 }
+
+@keyframes heroFadeUp {
+  0% {
+    opacity: 0;
+    transform: translateY(28px);
+    filter: blur(6px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+    filter: blur(0);
+  }
+}
+
+@keyframes heroShowcaseIn {
+  0% {
+    opacity: 0;
+    transform: translateY(24px) scale(0.96);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes gentleFloat {
+  0%,
+  100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-hero-up {
+  opacity: 0;
+  animation: heroFadeUp 0.9s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.animate-hero-showcase {
+  opacity: 0;
+  animation:
+    heroShowcaseIn 1.05s cubic-bezier(0.22, 1, 0.36, 1) 0.25s forwards,
+    gentleFloat 7s ease-in-out 1.3s infinite;
+}
+
+.delay-100 {
+  animation-delay: 100ms;
+}
+.delay-200 {
+  animation-delay: 200ms;
+}
+.delay-300 {
+  animation-delay: 320ms;
+}
+.delay-400 {
+  animation-delay: 440ms;
+}
+.delay-500 {
+  animation-delay: 560ms;
+}
